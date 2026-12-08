@@ -1,0 +1,76 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="55%" stop-color="#222226" />
+      <stop offset="100%" stop-color="#141B24" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1050 160) rotate(90) scale(220 340)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#18181B" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="roundedFrame">
+      <rect width="1280" height="320" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedFrame)">
+    <rect width="1280" height="320" fill="url(#bgGrad)" />
+    <rect width="1280" height="320" fill="url(#techGrid)" />
+    <rect width="1280" height="320" fill="url(#glowRight)" />
+
+    <g opacity="0.85">
+      <circle cx="1060" cy="160" r="125" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="6 6" />
+      <circle cx="1060" cy="160" r="85" stroke="#10B981" stroke-opacity="0.22" stroke-width="1.5" />
+      
+      <rect x="920" y="96" width="270" height="128" rx="12" fill="#1E1E22" stroke="#3F3F46" stroke-width="1.2" />
+      <circle cx="942" cy="116" r="4.5" fill="#EF4444" opacity="0.85" />
+      <circle cx="958" cy="116" r="4.5" fill="#F59E0B" opacity="0.85" />
+      <circle cx="974" cy="116" r="4.5" fill="#10B981" opacity="0.85" />
+      <line x1="920" y1="132" x2="1190" y2="132" stroke="#2E2E34" stroke-width="1" />
+
+      <text x="940" y="156" fill="#22D3EE" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">const</text>
+      <text x="986" y="156" fill="#F4F4F5" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">dev = {</text>
+      <text x="956" y="178" fill="#A1A1AA" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">role:</text>
+      <text x="1002" y="178" fill="#34D399" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">"Full-Stack &amp; UI/UX"</text>
+      <text x="956" y="200" fill="#A1A1AA" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">base:</text>
+      <text x="1002" y="200" fill="#38BDF8" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">"Bandung, ID"</text>
+      <text x="940" y="216" fill="#F4F4F5" font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13">};</text>
+    </g>
+
+    <rect x="68" y="64" width="184" height="28" rx="14" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
+    <circle cx="86" cy="78" r="4" fill="#10B981" />
+    <text x="100" y="82" fill="#6EE7B7" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">SOFTWARE ENGINEER</text>
+
+    <text x="68" y="148" fill="#FAFAFA" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">Azka Putra Wirayudha</text>
+
+    <text x="68" y="188" fill="#A1A1AA" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Building scalable web apps, RESTful APIs &amp; thoughtful UI/UX.</text>
+
+    <g font-family="Consolas, &#39;Courier New&#39;, monospace" font-size="13" fill="#D4D4D8">
+      <rect x="68" y="218" width="96" height="28" rx="6" fill="#27272A" stroke="#3F3F46" stroke-width="1" />
+      <text x="116" y="236" text-anchor="middle">Full-Stack</text>
+
+      <rect x="174" y="218" width="108" height="28" rx="6" fill="#27272A" stroke="#3F3F46" stroke-width="1" />
+      <text x="228" y="236" text-anchor="middle">Backend API</text>
+
+      <rect x="292" y="218" width="114" height="28" rx="6" fill="#27272A" stroke="#3F3F46" stroke-width="1" />
+      <text x="349" y="236" text-anchor="middle">UI/UX Design</text>
+    </g>
+
+    <rect x="0" y="317" width="1280" height="3" fill="url(#accentLine)" />
+    <rect x="0.5" y="0.5" width="1279" height="319" rx="15.5" stroke="#3F3F46" stroke-opacity="0.7" />
+  </g>
+</svg>
