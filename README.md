@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e1b4b&height=200§ion=header&text=Azka%20Putra%20Wirayudha&fontSize=38&fontColor=ffffff&desc=Full-Stack%20Web%20Developer%20%26%20UI%2FUX%20Designer&descAlignY=68&descSize=16" width="100%" />
+<img src="./banner.svg" width="100%" alt="Azka Putra Wirayudha Banner" />
 
 <p><strong>Applied Software Engineering · Telkom University</strong></p>
 
@@ -32,7 +32,7 @@ I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) stu
 | Field | Details |
 | :--- | :--- |
 | **Based In** | Bandung, Indonesia |
-| **Studying** | D3 Rekayasa Perangkat Lunak Aplikasi (RPLA), Telkom University |
+| **Studying** | D3 Rekayasa Perangkat Lunak Aplikasi, Telkom University |
 | **Building** | Full-stack web apps, RESTful APIs, geospatial services, & UI/UX prototypes |
 | **Focus** | Full-stack web engineering, backend & spatial databases, cloud deployment, UI/UX design |
 
@@ -42,8 +42,11 @@ I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) stu
 
 ## Featured Work
 
+> [!NOTE]
+> Some of this work lives in organization, competition, or team repositories. The write-ups below summarize the architecture and my direct contributions—click any project to expand it.
+
 <details>
-<summary><strong>Taxy: Solusi Pajak Praktis untuk Generasi Digital</strong> — AI-powered tax estimation & educational web app</summary>
+<summary><strong>Taxy: Solusi Pajak Praktis untuk Generasi Digital</strong> · AI-powered tax estimation & educational web app · <a href="https://taxy.nicework.cyou/">taxy.nicework.cyou</a></summary>
 <br />
 
 Kalkulator estimasi pajak yang tidak hanya menampilkan angka, tetapi juga menjelaskan hasilnya dalam bahasa yang mudah dipahami.
@@ -63,10 +66,10 @@ Kalkulator estimasi pajak yang tidak hanya menampilkan angka, tetapi juga menjel
 </details>
 
 <details>
-<summary><strong>SAGE (Huawei ICT Competition)</strong> — Geospatial crop-health analysis & cloud platform</summary>
+<summary><strong>SAGE (Huawei ICT Competition)</strong> · Geospatial crop-health analysis & cloud platform</summary>
 <br />
 
-Platform pemantauan kesehatan tanaman berbasis geospasial yang dikembangkan untuk **Huawei ICT Competition (Innovation Track)**.
+Platform pemantauan kesehatan tanaman berbasis geospasial yang dikembangkan dan dikompetisikan pada **Huawei ICT Competition (Innovation Track)**.
 
 - **Fokus:** Pemrosesan data spasial lahan pertanian dan penyajian analisis kesehatan tanaman secara cepat melalui layanan API berbasis cloud.
 - **Fitur Utama:**
@@ -79,7 +82,7 @@ Platform pemantauan kesehatan tanaman berbasis geospasial yang dikembangkan untu
 </details>
 
 <details>
-<summary><strong>HelPhin LMS</strong> — Admin & superadmin learning management system interface</summary>
+<summary><strong>HelPhin LMS</strong> · Admin & superadmin learning management system interface</summary>
 <br />
 
 Aplikasi web Learning Management System (LMS) milik organisasi kemahasiswaan IT **UKM HelPhin** untuk mendukung pengelolaan pembelajaran dan pengguna.
@@ -93,25 +96,10 @@ Aplikasi web Learning Management System (LMS) milik organisasi kemahasiswaan IT 
 </details>
 
 <details>
-<summary><strong>AI Meme, Quote & Poster Generator</strong> — Web app transformasi gambar & ide teks berbasis AI</summary>
+<summary><strong>Terraspace (PKM-KC 2026)</strong> · Konsep aplikasi Android pertanian presisi</summary>
 <br />
 
-Aplikasi web yang mengubah gambar unggahan dan ide teks pengguna menjadi meme, kutipan, serta poster bergaya visual secara otomatis.
-
-- **Fitur Utama:**
-  - Pemrosesan gambar dan prompt teks terintegrasi layanan AI
-  - Pencatatan riwayat pemakaian dan aktivitas sistem melalui skema `ai_usage_logs` dan `activity_logs`
-  - Prototipe antarmuka berbasis Figma dengan tampilan responsif
-- **Teknologi:** Laravel, PHP, Tailwind CSS, MySQL/PostgreSQL, Figma
-- **Peran Saya:** AI Service Integration, Database Schema Design & UI/UX Prototyping
-
-</details>
-
-<details>
-<summary><strong>Terraspace (PKM-KC 2026)</strong> — Konsep aplikasi Android pertanian presisi</summary>
-<br />
-
-Proposal dan rancangan aplikasi Android pendukung pertanian presisi yang dikembangkan bersama tim multidisiplin beranggotakan 5 orang di Telkom University dan lolos tahap seleksi awal **PKM-KC 2026**.
+Rancangan aplikasi Android pendukung pertanian presisi yang dikembangkan bersama tim multidisiplin beranggotakan 5 orang di Telkom University dan berhasil lolos tahap seleksi awal **PKM-KC 2026**.
 
 - **Fokus:** Membantu perencanaan tanam yang lebih terukur melalui pendekatan teknologi seluler dan analisis kondisi lahan.
 - **Peran Saya:** Anggota Tim Pengembang (Telkom University)
@@ -119,10 +107,10 @@ Proposal dan rancangan aplikasi Android pendukung pertanian presisi yang dikemba
 </details>
 
 <details>
-<summary><strong>Media & Anime Tracking Web App (An-Tech)</strong> — Platform katalog dan rating media</summary>
+<summary><strong>Media & Anime Tracking Web App (An-Tech)</strong> · Platform katalog dan rating media</summary>
 <br />
 
-Aplikasi web katalog dan penilaian anime/media yang dirancang dari wireframe hingga implementasi antarmuka penuh untuk proyek *Pemrograman Berbasis Web*.
+Aplikasi web katalog dan penilaian anime/media yang selesai dirancang dari prototipe Figma hingga implementasi antarmuka web penuh.
 
 - **Fitur Utama:**
   - Katalog daftar tontonan, halaman detail, dan fitur penilaian pengguna
@@ -133,21 +121,21 @@ Aplikasi web katalog dan penilaian anime/media yang dirancang dari wireframe hin
 </details>
 
 <details>
-<summary><strong>OpenJob API & Bookshelf API</strong> — Layanan backend RESTful API</summary>
+<summary><strong>OpenJob API & Bookshelf API</strong> · Layanan backend RESTful API</summary>
 <br />
 
-Kumpulan layanan backend RESTful API untuk manajemen lowongan kerja (*OpenJob*) dan pengelolaan koleksi buku (*Bookshelf*).
+Layanan backend RESTful API terverifikasi untuk manajemen lowongan kerja (*OpenJob*) dan pengelolaan koleksi buku (*Bookshelf*).
 
 - **Fitur Utama:**
   - Autentikasi dan otorisasi pengguna, operasi CRUD lengkap, serta validasi input
-  - Persistensi data relasional dan pengujian otomatis menggunakan Postman test suites
+  - Persistensi data relasional dan lulus seluruh rangkaian pengujian otomatis menggunakan Postman test suites
 - **Teknologi:** Node.js, Express.js, PostgreSQL, Postman
 - **Peran Saya:** Backend Developer
 
 </details>
 
 <details>
-<summary><strong>MyNotes</strong> — Aplikasi catatan personal berbasis React</summary>
+<summary><strong>MyNotes</strong> · Aplikasi catatan personal berbasis React</summary>
 <br />
 
 Aplikasi web manajemen catatan harian dengan integrasi RESTful API dan dukungan pergantian tema tampilan.
@@ -162,52 +150,4 @@ Aplikasi web manajemen catatan harian dengan integrasi RESTful API dan dukungan 
 </details>
 
 <details>
-<summary><strong>belajar_kuy Database Architecture</strong> — Perancangan skema basis data platform e-learning</summary>
-<br />
-
-Perancangan arsitektur basis data relasional untuk platform pembelajaran daring (*Sistem Basis Data*).
-
-- **Fitur Utama:**
-  - Normalisasi dan perancangan 14 tabel relasional yang mencakup manajemen pengguna, kelas, materi, kuis, dan progres belajar
-  - Dokumentasi teknis lengkap dan implementasi DDL/DML
-- **Teknologi:** SQL, PostgreSQL / MySQL
-- **Peran Saya:** Database Designer
-
-</details>
-
-<details>
-<summary><strong>Personal Finance & Savings Telegram Bot</strong> — Bot pencatat keuangan pribadi</summary>
-<br />
-
-Bot Telegram otomatis untuk mencatat arus kas harian dan memantau progres tabungan secara praktis langsung dari chat.
-
-- **Fitur Utama:**
-  - Pencatatan pemasukan, pengeluaran, dan target tabungan berbasis perintah cepat
-  - Rekap saldo dan riwayat transaksi pribadi
-- **Teknologi:** Python, Telegram Bot API
-- **Peran Saya:** Solo Developer
-
-</details>
-
-<details>
-<summary><strong>Bookshelf Web App</strong> — Aplikasi manajemen rak bacaan berbasis Web Storage</summary>
-<br />
-
-Aplikasi web front-end untuk mencatat dan mengelompokkan daftar buku yang sedang maupun selesai dibaca tanpa memerlukan server eksternal.
-
-- **Fitur Utama:**
-  - Pemisahan rak buku (*Belum selesai dibaca* dan *Selesai dibaca*), pencarian judul, dan penyimpanan lokal persisten
-- **Teknologi:** HTML, CSS, JavaScript, Browser Web Storage
-- **Peran Saya:** Frontend Developer
-
-</details>
-
----
-
-## Stack
-
-- **Languages:** JavaScript, TypeScript, PHP, Python, Java, SQL, HTML/CSS
-- **Frontend:** React, Next.js, Tailwind CSS, Bootstrap 5, Blade
-- **Backend:** Laravel, Node.js, Express.js, FastAPI
-- **Databases & Storage:** PostgreSQL (PostGIS), MySQL, MongoDB, Firebase, Redis
-- **DevOps, Cloud & Tools:** Docker, Nginx, AWS EC2, Huawei Cloud, Git/GitHub, Linux (WSL), Postman, Figma
+<summary><strong>Personal Finance & Savings Telegram Bot</strong> · Bot
